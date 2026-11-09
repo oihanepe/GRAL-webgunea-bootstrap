@@ -1,0 +1,384 @@
+/* KOLOREAK ETA OINARRIZKO ESTILOA */
+:root {
+    --beltza: #171717;
+    --grisa: #777777;
+    --beige: #E8DFD2;
+    --hondo: #F5F2ED;
+    --zuria: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--hondo);
+    color: var(--beltza);
+}
+
+/* MENU */
+.menu {
+    background-color: var(--beltza);
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    margin-left: 12px;
+}
+
+/* PORTADA */
+.portada {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,0.72), rgba(0,0,0,0.12)),
+        url("../img/portada.jpg") center / cover no-repeat;
+    color: var(--zuria);
+}
+
+.portada-testua {
+    max-width: 650px;
+    padding: 65px 0;
+}
+
+.goiburua {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.portada h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.98;
+    margin: 18px 0;
+}
+
+.azpititulua {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn-beige {
+    background-color: var(--beige);
+    color: var(--beltza);
+    border-radius: 30px;
+    padding: 11px 24px;
+    font-weight: bold;
+}
+
+.btn-beige:hover {
+    background-color: var(--zuria);
+    color: var(--beltza);
+}
+
+/* TITULUA ETA TXARTELAK */
+.atal-nagusia {
+    padding-top: 55px;
+    padding-bottom: 20px;
+}
+
+.sarrera {
+    margin-bottom: 30px;
+}
+
+.sarrera h2 {
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    font-weight: bold;
+}
+
+.sarrera p {
+    color: var(--grisa);
+    font-size: 1.1rem;
+}
+
+.atal-txartela {
+    border: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: var(--zuria);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transition: transform 0.2s;
+}
+
+.atal-txartela:hover {
+    transform: translateY(-5px);
+}
+
+.atal-txartela img {
+    height: 175px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.card-text {
+    color: var(--grisa);
+}
+
+.atal-esteka {
+    color: #A77B4D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.atal-esteka:hover {
+    color: var(--beltza);
+}
+
+/* TALDEAREN ATALA */
+.taldea {
+    margin: 30px 0 10px;
+    padding: 22px;
+    border-radius: 15px;
+    background-color: var(--beige);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.taldea h2 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.taldea p {
+    margin: 0;
+}
+
+/* OINA */
+.footer {
+    margin-top: 15px;
+    padding: 24px 0;
+    background-color: #EAE6E0;
+    color: var(--beltza);
+}
+
+/* PANTAILA TXIKIETARAKO */
+@media (max-width: 576px) {
+    .portada {
+        min-height: 390px;
+    }
+
+    .portada-testua {
+        padding: 45px 12px;
+    }
+
+    .taldea {
+        text-align: center;
+    }
+}
+
+/* PAGINA DE ARAUDIA */
+
+.pagina-goiburua {
+    background-color: var(--beige);
+    padding: 65px 0;
+}
+
+.pagina-goiburua h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.pagina-goiburua p {
+    color: var(--grisa);
+    font-size: 1.1rem;
+}
+
+.pagina-goiburua .goiburua {
+    color: var(--beltza);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.araudia-edukia {
+    padding-top: 45px;
+    padding-bottom: 55px;
+}
+
+.araudia-sarrera {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+    font-size: 1.15rem;
+    color: var(--grisa);
+}
+
+.araudi-atala {
+    display: flex;
+    gap: 25px;
+    background-color: var(--zuria);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+}
+
+.araudi-zenbakia {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #A77B4D;
+}
+
+.araudi-testua {
+    flex: 1;
+}
+
+.araudi-testua h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.atal-azalpena {
+    color: var(--grisa);
+    margin-bottom: 20px;
+}
+
+.araudi-zerrenda {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.araudi-zerrenda li {
+    padding: 8px 0;
+    line-height: 1.6;
+}
+
+.araudia-oharra {
+    background-color: var(--beige);
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 15px;
+}
+
+.araudia-oharra h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.araudia-oharra p {
+    line-height: 1.7;
+}
+
+.araudia-oharra .btn {
+    margin-top: 10px;
+}
+
+@media (max-width: 576px) {
+    .araudi-atala {
+        padding: 22px;
+        gap: 15px;
+    }
+
+    .araudi-zenbakia {
+        font-size: 1.5rem;
+    }
+}
+
+/* DESPLEGABLES DE ARAUDIA */
+
+.araudia-akordeoia {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.araudia-akordeoia .accordion-item {
+    border: none;
+    border-radius: 14px !important;
+    overflow: hidden;
+    margin-bottom: 18px;
+    background-color: var(--zuria);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.araudia-akordeoia .accordion-button {
+    background-color: var(--zuria);
+    color: var(--beltza);
+    padding: 24px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.araudia-akordeoia .accordion-button:not(.collapsed) {
+    background-color: var(--beige);
+    color: var(--beltza);
+}
+
+.zenbaki-txikia {
+    color: #A77B4D;
+    margin-right: 18px;
+    font-size: 1rem;
+}
+
+.araudia-akordeoia .accordion-body {
+    padding: 25px 30px;
+    line-height: 1.7;
+}
+
+.araudia-akordeoia .accordion-body p {
+    color: var(--grisa);
+}
+
+.araudia-akordeoia .accordion-button::after {
+    margin-left: auto;
+}
+
+/* AZPI-ATALAK: INFORMATIKA FAKULTATEA */
+
+.azpi-akordeoia {
+    margin-top: 20px;
+    margin-left: 20px;
+    padding-left: 18px;
+    border-left: 2px solid var(--beige);
+}
+
+.azpi-kutxa {
+    background-color: var(--hondo);
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.azpi-kutxa h3 {
+    font-size: 1.05rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.azpi-kutxa p {
+    color: var(--grisa);
+    margin-bottom: 8px;
+}
+
+.azpi-kutxa a {
+    color: #A77B4D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.azpi-kutxa a:hover {
+    color: var(--beltza);
+    text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+    .azpi-akordeoia {
+        margin-left: 5px;
+        padding-left: 12px;
+    }
+}
