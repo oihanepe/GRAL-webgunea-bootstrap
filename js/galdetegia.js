@@ -1,78 +1,46 @@
-// GrAL autoebaluazio galdetegia
-// Galderak Araudia atalean (araudia.html) jasotako informazioan oinarritzen dira.
+// GrAL autoebaluazio galdetegia: "Ulermena autoebaluatzeko galdetegia" (Google Forms) originaleko galderak.
 
 const galderak = [
     {
-        galdera: "GrALa nola egin behar da?",
-        aukerak: ["Banaka", "Bikoteka", "Gehienez lau lagunen taldean"],
+        galdera: "Gure web guneko informazioa guztiz fidagarria da?",
+        aukerak: [
+            "Fidagarria da, baina EHUko web ofizialean informazioa egiaztatu behar da.",
+            "Bai, guztiz fidagarria da, webgune honetan begiratzearekin nahikoa da."
+        ],
         zuzena: 0,
-        azalpena: "GrALa banaka egin behar da."
+        azalpena: "Webgune honek EHUko iturrietatik jasotako informazioa eskaintzen du, baina ez ditu iturri ofizialak ordezkatzen: beti egiaztatu EHUko web ofizialean."
     },
     {
-        galdera: "Zein da hausnarketaren gutxieneko luzera (printzipio eta balio demokratikoei eta GJHei buruzkoa)?",
-        aukerak: ["100 hitz", "220 hitz", "500 hitz"],
-        zuzena: 1,
-        azalpena: "Gutxienez 220 hitzeko hausnarketa egin behar da, printzipio eta balio demokratikoak eta GJHak kontuan hartuta."
-    },
-    {
-        galdera: "Besteren baten datuak erabiltzen badira, zer egin behar da?",
-        aukerak: ["Ezer ez, publikoak badira", "Anonimizatu egin behar dira", "Zuzendariari bakarrik jakinarazi"],
-        zuzena: 1,
-        azalpena: "Besteren baten datuak erabiliz gero, anonimizatu egin behar dira."
-    },
-    {
-        galdera: "Zer erabili behar da lanaren garapenean?",
+        galdera: "Zure saileko aurreko urteko GrALen memoriak non daude?",
         aukerak: [
-            "Edozein tipografia eta irudi",
-            "EHUren irudi korporatiboa eta tipografia ofiziala",
-            "Zuzendariak aukeratutako irudia bakarrik"
+            "Sail guztietako memoriak batera daude",
+            "Sail bakoitzeko memoriak gure webguneko botoien bidez atzitu daitezke",
+            "Ez daude aurreko urteko"
         ],
         zuzena: 1,
-        azalpena: "Garapenean EHUren irudi korporatiboa eta tipografia ofiziala erabili behar dira."
+        azalpena: "Memoriak atalean, sail bakoitzeko memoriak dagozkion botoien bidez atzitu daitezke."
     },
     {
-        galdera: "Nork zehazten ditu aurkezpenaren formatua, epeak eta prozedura?",
-        aukerak: ["Ikasleak", "Dagokion zentroak", "Zuzendariak"],
-        zuzena: 1,
-        azalpena: "Dagokion zentroak ezarritako formatu, epe eta prozeduraren arabera aurkeztu behar da."
+        galdera: "Noiz matrikulatu behar zara GAURen lehenengo deialdirako?",
+        aukerak: ["Urriaren 16a arte", "Otsailaren 5 arte", "Ekainaren 15 arte"],
+        zuzena: 0,
+        azalpena: "Egiaztatu data Egutegia atalean eta EHUko web ofizialean."
     },
     {
-        galdera: "Nolakoa da GrALaren defentsa?",
-        aukerak: ["Pribatua eta online soilik", "Publikoa eta aurrez aurrekoa", "Idatzizkoa soilik"],
-        zuzena: 1,
-        azalpena: "Defentsa publikoa eta aurrez aurrekoa da."
-    },
-    {
-        galdera: "Zein da zuzendariaren eginkizuna?",
+        galdera: "Zein dago gaizki?",
         aukerak: [
-            "Lana ikaslearen ordez garatzea",
-            "Ikaslea orientatu eta laguntzea, eta lanaren alderdi etikoak aztertzea",
-            "Lana kalifikatzea"
-        ],
-        zuzena: 1,
-        azalpena: "Zuzendariak ikaslea orientatu eta lagundu behar du, eta lanaren alderdi etikoak aztertu; baina ez du lanaren garapenaren ardura."
-    },
-    {
-        galdera: "Nork ebaluatzen eta kalifikatzen du GrALa?",
-        aukerak: ["Zuzendariak bakarrik", "Ebaluazio-epaimahaiak", "Ikasle-taldeak"],
-        zuzena: 1,
-        azalpena: "GrALa dagokion ebaluazio-epaimahaiaren aurrean defendatzen da, eta epaimahaiak ebaluatu eta kalifikatuko du."
-    },
-    {
-        galdera: "Zein hizkuntzatan egin daiteke GrALaren aurkezpena eta defentsa?",
-        aukerak: [
-            "Euskaraz soilik",
-            "Gaztelaniaz soilik",
-            "Graduaren irakaskuntzan erabilitako hizkuntzetan"
+            "GrALa banaka egin behar da.",
+            "Hizkuntza inklusiboa erabili behar da.",
+            "Gutxienez 500 hitzeko hausnarketa egin behar da printzipio eta balio demokratikoak eta GJHak kontuan hartuta"
         ],
         zuzena: 2,
-        azalpena: "Aurkezpena eta defentsa graduaren irakaskuntzan erabilitako hizkuntzetan egin daiteke."
+        azalpena: "Hausnarketak gutxienez 220 hitzekoa izan behar du, ez 500ekoa."
     },
     {
-        galdera: "Zer hizkuntza mota erabili behar da GrALean?",
-        aukerak: ["Hizkuntza inklusiboa", "Hizkuntza teknikoa soilik", "Hizkuntza informala"],
+        galdera: "Zuzendariak ez du lanaren garapenaren ardura",
+        aukerak: ["Egia", "Gezurra"],
         zuzena: 0,
-        azalpena: "Hizkuntza inklusiboa erabili behar da."
+        azalpena: "Zuzendariak ikaslea orientatu eta lagundu behar du, baina ez du lanaren garapenaren ardura."
     }
 ];
 
