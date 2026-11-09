@@ -572,3 +572,347 @@ body {
         text-align: left;
     }
 }
+
+
+/* GRALGUNEAREN ORRIA (SIMULAZIOA) */
+
+.gralgunea-azpititulua {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.gralgunea-pausoak {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.gralgunea-pausoa {
+    display: flex;
+    gap: 18px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+    background-color: var(--zuria);
+    border-radius: 14px;
+    border-left: 5px solid var(--beige);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    opacity: 0.6;
+    transition: opacity 0.25s, border-color 0.25s;
+}
+
+.gralgunea-pausoa.aktibo {
+    opacity: 1;
+    border-left-color: #A77B4D;
+}
+
+.gralgunea-pausoa.eginda {
+    opacity: 1;
+    border-left-color: #4F8A5B;
+}
+
+.gralgunea-pausoa-zenbakia {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--beige);
+    font-weight: bold;
+}
+
+.gralgunea-pausoa.aktibo .gralgunea-pausoa-zenbakia {
+    background-color: var(--beltza);
+    color: var(--zuria);
+}
+
+.gralgunea-pausoa.eginda .gralgunea-pausoa-zenbakia {
+    background-color: #4F8A5B;
+    color: var(--zuria);
+}
+
+.gralgunea-pausoa h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0 0 6px;
+}
+
+.gralgunea-pausoa p {
+    margin: 0;
+    color: var(--grisa);
+    line-height: 1.6;
+}
+
+.gralgunea-emaitza {
+    margin-top: 24px;
+    padding: 26px;
+    text-align: center;
+    background-color: var(--beige);
+    border-radius: 15px;
+}
+
+.gralgunea-emaitza:focus {
+    outline: none;
+}
+
+.gralgunea-emaitza h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 8px 0 10px;
+}
+
+/* Mugikorra */
+.gralgunea-mugikorra {
+    position: relative;
+    max-width: 380px;
+    min-height: 640px;
+    margin: 0 auto;
+    background-color: var(--zuria);
+    border: 10px solid var(--beltza);
+    border-radius: 38px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.gralgunea-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background-color: var(--beltza);
+    color: var(--zuria);
+    font-size: 0.85rem;
+}
+
+.gralgunea-barra-izena {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.gralgunea-barra-url {
+    color: #bbbbbb;
+}
+
+.gralgunea-pantaila {
+    flex: 1;
+    padding: 26px 22px;
+    overflow-y: auto;
+}
+
+.gralgunea-pantaila h3 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.gralgunea-argia {
+    color: var(--grisa);
+    margin-bottom: 18px;
+}
+
+.gralgunea-logoa {
+    width: 56px;
+    height: 56px;
+    margin: 20px 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background-color: var(--beige);
+    color: #A77B4D;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.gralgunea-profila {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    margin-bottom: 20px;
+    background-color: var(--hondo);
+    border-radius: 12px;
+}
+
+.gralgunea-avatar {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #A77B4D;
+    color: var(--zuria);
+    font-weight: bold;
+}
+
+.gralgunea-agurra {
+    margin: 0 0 4px;
+    color: var(--grisa);
+}
+
+.gralgunea-bilaketa {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.gralgunea-eskaneatu {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 20px;
+    background-color: transparent;
+    border: 2px dashed #A77B4D;
+    border-radius: 10px;
+    color: #A77B4D;
+    font-weight: bold;
+}
+
+.gralgunea-eskaneatu:hover {
+    background-color: var(--hondo);
+}
+
+.gralgunea-etiketa {
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.gralgunea-zerrenda {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.gralgunea-ikaslea {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    background-color: var(--hondo);
+    border: 0;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.gralgunea-ikaslea small {
+    color: var(--grisa);
+}
+
+.gralgunea-ikaslea:hover {
+    background-color: var(--beige);
+}
+
+.gralgunea-abisua {
+    color: #B5473A;
+    font-weight: bold;
+}
+
+.gralgunea-atzera {
+    padding: 0;
+    margin-bottom: 14px;
+    background: none;
+    border: 0;
+    color: #A77B4D;
+    font-weight: bold;
+}
+
+.gralgunea-datua {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background-color: var(--hondo);
+    border-radius: 12px;
+}
+
+.gralgunea-datua-izena {
+    color: var(--grisa);
+    font-size: 0.85rem;
+}
+
+.gralgunea-datua .progress {
+    height: 8px;
+    background-color: var(--beige);
+}
+
+.gralgunea-datua .progress-bar {
+    background-color: #A77B4D;
+}
+
+.gralgunea-etiketa-egoera {
+    align-self: flex-start;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.gralgunea-etiketa-egoera.baimenduta {
+    background-color: #E3F0E5;
+    color: #2F6B3B;
+}
+
+.gralgunea-etiketa-egoera.ez-baimenduta {
+    background-color: #F6DFDB;
+    color: #9A3A2E;
+}
+
+.gralgunea-eskanerra {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(23,23,23,0.88);
+    color: var(--zuria);
+    z-index: 5;
+}
+
+.gralgunea-eskanerra[hidden] {
+    display: none;
+}
+
+.gralgunea-eskanerra-lerroa {
+    width: 70%;
+    height: 3px;
+    margin-bottom: 18px;
+    background-color: #A77B4D;
+    animation: gralgunea-eskaneatu 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes gralgunea-eskaneatu {
+    from { transform: translateY(-50px); }
+    to { transform: translateY(50px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gralgunea-eskanerra-lerroa {
+        animation: none;
+    }
+
+    .gralgunea-pausoa {
+        transition: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .gralgunea-pausoa {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .gralgunea-mugikorra {
+        border-width: 8px;
+        border-radius: 30px;
+    }
+}
