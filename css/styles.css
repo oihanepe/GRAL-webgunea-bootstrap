@@ -382,3 +382,193 @@ body {
         padding-left: 12px;
     }
 }
+
+
+/* EGUTEGIAREN ORRIA */
+
+.egutegia-kutxa {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: var(--zuria);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.egutegia-goiburua {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.egutegia-goiburua h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.egutegia-markoa {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--beige);
+    background-color: var(--hondo);
+}
+
+.egutegia-markoa iframe {
+    display: block;
+    width: 100%;
+    height: 620px;
+    border: 0;
+}
+
+.egutegia-oharra-txikia {
+    margin: 15px 0 0;
+    font-size: 0.9rem;
+    color: var(--grisa);
+}
+
+@media (max-width: 576px) {
+    .egutegia-kutxa {
+        padding: 18px;
+    }
+
+    .egutegia-markoa iframe {
+        height: 480px;
+    }
+}
+
+
+/* AUTOEBALUAZIOAREN ORRIA (GALDETEGIA) */
+
+.galdetegia {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.galdetegia-aurrerapena {
+    margin-bottom: 20px;
+    color: var(--grisa);
+    font-weight: bold;
+    text-align: right;
+}
+
+.galdera-txartela {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 24px 28px;
+    background-color: var(--zuria);
+    border-radius: 14px;
+    border-left: 5px solid var(--beige);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.galdera-izenburua {
+    margin: 0 0 14px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.galdera-aukera {
+    padding: 10px 12px 10px 2.2rem;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    background-color: var(--hondo);
+}
+
+.galdera-aukera .form-check-input {
+    margin-top: 0.3rem;
+}
+
+.galdera-aukera .form-check-input:checked {
+    background-color: var(--beltza);
+    border-color: var(--beltza);
+}
+
+.galdera-aukera .form-check-label {
+    display: block;
+    cursor: pointer;
+}
+
+.galdera-txartela.zuzena {
+    border-left-color: #4F8A5B;
+}
+
+.galdera-txartela.okerra {
+    border-left-color: #B5473A;
+}
+
+.galdera-aukera.aukera-zuzena {
+    background-color: #E3F0E5;
+    font-weight: bold;
+}
+
+.galdera-aukera.aukera-okerra {
+    background-color: #F6DFDB;
+}
+
+.galdera-azalpena {
+    margin: 12px 0 0;
+    color: var(--grisa);
+    line-height: 1.6;
+}
+
+.galdetegia-botoiak {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.galdetegia-berrezarri {
+    border-radius: 30px;
+    padding: 11px 24px;
+    font-weight: bold;
+}
+
+.galdetegia-abisua {
+    margin-top: 15px;
+    color: #B5473A;
+    font-weight: bold;
+}
+
+.galdetegia-emaitza {
+    max-width: 950px;
+    margin: 40px auto 0;
+    padding: 30px;
+    text-align: center;
+    background-color: var(--zuria);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.galdetegia-emaitza:focus {
+    outline: none;
+}
+
+.galdetegia-emaitza h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 10px 0 12px;
+}
+
+.galdetegia-emaitza p {
+    color: var(--grisa);
+}
+
+.galdetegia-emaitza .goiburua {
+    color: var(--beltza);
+}
+
+@media (max-width: 576px) {
+    .galdera-txartela {
+        padding: 18px;
+    }
+
+    .galdetegia-aurrerapena {
+        text-align: left;
+    }
+}
