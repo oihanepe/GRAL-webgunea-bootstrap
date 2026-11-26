@@ -424,6 +424,86 @@ body {
     border: 0;
 }
 
+.egutegia-tresnak {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.egutegia-aholkua {
+    font-size: 0.85rem;
+    color: var(--grisa);
+}
+
+/* Txartelak: mugikorrean bakarrik; huts eginez gero, iframe-a erakusten da */
+.egutegia-txartelak {
+    display: none;
+}
+
+.egutegia-kargatzen {
+    margin: 0;
+    color: var(--grisa);
+}
+
+.egutegia-saila {
+    margin: 22px 0 10px;
+    padding-bottom: 6px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    border-bottom: 2px solid var(--beige);
+}
+
+.egutegia-saila:first-child {
+    margin-top: 0;
+}
+
+.egutegia-txartela {
+    margin-bottom: 12px;
+    padding: 14px 16px;
+    background-color: var(--hondo);
+    border: 1px solid var(--beige);
+    border-radius: 12px;
+}
+
+.egutegia-txartela-titulua {
+    margin: 0 0 8px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.egutegia-txartela dl {
+    margin: 0;
+}
+
+.egutegia-txartela dt {
+    font-size: 0.78rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--grisa);
+}
+
+.egutegia-txartela dd {
+    margin: 0 0 8px;
+    overflow-wrap: anywhere;
+}
+
+.egutegia-txartela dd:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+    .egutegia-kutxa:not(.egutegia-fallback) .egutegia-txartelak {
+        display: block;
+    }
+
+    .egutegia-kutxa:not(.egutegia-fallback) .egutegia-markoa,
+    .egutegia-kutxa:not(.egutegia-fallback) .egutegia-tresnak {
+        display: none;
+    }
+}
+
 .egutegia-oharra-txikia {
     margin: 15px 0 0;
     font-size: 0.9rem;
