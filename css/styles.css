@@ -995,4 +995,29 @@ body {
         border-width: 8px;
         border-radius: 30px;
     }
+    .accordion-item{
+    border:1px solid #d7ccbc;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:1rem;
+}
+
+.accordion-button{
+    background:#f4efe8;
+    color:#111;
+    font-weight:700;
+}
+
+.accordion-button:not(.collapsed){
+    background:#e8e0d4;
+    color:#111;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-body{
+    padding:1rem;
+}
 }

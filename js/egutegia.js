@@ -148,19 +148,140 @@
         return url;
     }
 
-    function kargatu() {
-        if (!txartelak) return;
-        fetch(csvUrla())
-            .then(function (r) {
-                if (!r.ok) throw new Error('HTTP ' + r.status);
-                return r.text();
-            })
-            .then(function (testua) {
-                if (/^\s*<(!doctype|html)/i.test(testua)) throw new Error('Ez da CSV');
-                erakutsi(parseCSV(testua));
-            })
-            .catch(function () { erabiliIframea(); });
-    }
+  function kargatu() {
+
+    txartelak.innerHTML = `
+    <div class="accordion" id="egutegiaAccordion">
+
+        <!-- IKASLEAK -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#ikasleak">
+                    Ikasleentzat
+                </button>
+            </h2>
+
+            <div id="ikasleak" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            TFG-a GAURen matrikulatu eta defentsa eskatu GAUR-en bidez
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Urriaren 16rarte</dd>
+                            <dt>Bigarren deialdia</dt><dd>Otsailaren 5 arte</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Ekainaren 15 arte</dd>
+                            <dt>Laugarren deialdia</dt><dd>Irailaren 1arte</dd>
+                        </dl>
+                    </article>
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            Lana ADDI plataformara igo
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Urriaren 26rarte</dd>
+                            <dt>Bigarren deialdia</dt><dd>Otsailaren 15 arte</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Ekainaren 21erarte</dd>
+                            <dt>Laugarren deialdia</dt><dd>Irailaren 9rarte</dd>
+                        </dl>
+                    </article>
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            GrALaren defentsa
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Azaroaren 3tik 7ra</dd>
+                            <dt>Bigarren deialdia</dt><dd>Otsailaren 23tik 27ra</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Ekainaren 29tik uztailaren 15era</dd>
+                            <dt>Laugarren deialdia</dt><dd>Irailaren 16tik 25era</dd>
+                        </dl>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ZUZENDARIAK -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#zuzendariak">
+                    Zuzendarientzat
+                </button>
+            </h2>
+
+            <div id="zuzendariak" class="accordion-collapse collapse">
+                <div class="accordion-body">
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            Zuzendariak tribunalaren xehetasunak dituen informea igotzen du GAURera
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Urriaren 17rarte</dd>
+                            <dt>Bigarren deialdia</dt><dd>Otsailaren 6rarte</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Ekainaren 16rarte</dd>
+                            <dt>Laugarren deialdia</dt><dd>Irailaren 2rarte</dd>
+                        </dl>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- EPAIMAHAIA -->
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#epaimahaia">
+                    Epaimahaientzat
+                </button>
+            </h2>
+
+            <div id="epaimahaia" class="accordion-collapse collapse">
+                <div class="accordion-body">
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            Idazkariak kalifikazioak argitaratuko ditu eta akta dif.gral@ehu.eus-era bidaliko du
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Azaroaren 11</dd>
+                            <dt>Bigarren deialdia</dt><dd>Martxoaren 3a</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Uztailaren 17a</dd>
+                            <dt>Laugarren deialdia</dt><dd>Irailaren 29a</dd>
+                        </dl>
+                    </article>
+
+                    <article class="egutegia-txartela">
+                        <h4 class="egutegia-txartela-titulua">
+                            Kalifikazioen erreklamazioak eta behin betiko kalifikazioen argitarapena
+                        </h4>
+                        <dl>
+                            <dt>Lehenengo deialdia</dt><dd>Azaroaren 17a</dd>
+                            <dt>Bigarren deialdia</dt><dd>Martxoaren 9a</dd>
+                            <dt>Hirugarren deialdia</dt><dd>Uztailaren 22a</dd>
+                            <dt>Laugarren deialdia</dt><dd>Urriaren 5a</dd>
+                        </dl>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    `;
+}
 
     // Mugikorrean bakarrik kargatu; mahaigainean iframe-a erabiltzen da
     if (window.innerWidth <= MOBILE_MAX) {
